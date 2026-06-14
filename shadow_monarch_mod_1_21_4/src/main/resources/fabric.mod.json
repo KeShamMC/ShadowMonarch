@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowmonarch",
+  "version": "${version}",
+  "name": "Shadow Monarch",
+  "description": "Private CPvP awakening system with hologram, quests, mastery, and controls.",
+  "authors": ["SpyKeSham"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.spykesham.shadowmonarch.ShadowMonarch"
+    ],
+    "client": [
+      "com.spykesham.shadowmonarch.client.ShadowMonarchClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
